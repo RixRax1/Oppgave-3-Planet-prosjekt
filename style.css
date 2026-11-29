@@ -329,3 +329,13 @@ p {
 .planet img {
   height: 175px;
 }
+
+/*Footer styling*/
+footer{
+  background-color: black;
+}
+footer p{
+  width: 100%;
+  text-align: center;
+  color: white;
+}
