@@ -274,7 +274,10 @@ p {
   display: flex;
 }
 
-/* Other planets css */
+/* ========================= */
+/* OTHER PLANETS CSS         */
+/* ========================= */
+
 #otherplanets {
   background-image: url(images/space.jpg);
   padding-block: 15px;
@@ -299,6 +302,7 @@ p {
   flex-grow: 1.1;
   transform-origin: center;
 }
+
 /* Edge elements need slightly different css */
 #mercury {
   margin-left: 0px;
@@ -331,10 +335,10 @@ p {
 }
 
 /*Footer styling*/
-footer{
+footer {
   background-color: black;
 }
-footer p{
+footer p {
   width: 100%;
   text-align: center;
   color: white;
