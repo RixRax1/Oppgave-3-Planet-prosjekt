@@ -26,12 +26,19 @@ html {
 /* ========================= */
 /* HEADER                    */
 /* ========================= */
+body{
+  background-image: url(images/space.jpg);
+}
 
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 20px;
+  background-color: white;
+  position: sticky;
+  top: 0;
+  z-index: 2;
 }
 
 .logo {
@@ -66,6 +73,7 @@ header {
   display: flex;
   justify-content: flex-end;
   align-items: flex-start;
+  border-bottom: 2px solid white;
 }
 
 .hero-text {
@@ -153,7 +161,7 @@ p {
   right: -1%;
 }
 .tl-card {
-  border: 5px solid rgb(81, 174, 221);
+  border: 2px solid white;
   background-color: rgba(0, 0, 0, 0.8);
   padding: 10px;
   width: 25%;
@@ -179,7 +187,8 @@ p {
   align-items: center;
   gap: 20px;
   padding: 20px 20px;
-  background-color: whitesmoke;
+  background-image: url(images/space.jpg);
+  /*background-color: whitesmoke;*/
 }
 
 .moon-info {
@@ -187,12 +196,17 @@ p {
   display: flex;
   flex-direction: column;
   padding: 50px;
+  background-color: rgba(0, 0, 0, 0.8);
+  border-radius: 8px;
+  border: 2px solid white;
 }
 
 .moon-info h2 {
   text-align: center;
   margin-bottom: 20px;
+  color: white;
 }
+.moon-info p{color: white;}
 
 .moon-slider {
   display: flex;
@@ -204,9 +218,9 @@ p {
 
 .moon-card {
   flex: 0 0 250px;
-  background-color: white;
+  background-color: rgba(0, 0, 0, 0.8);
   border-radius: 8px;
-  border: 1px solid black;
+  border: 2px solid white;
   overflow: hidden;
   width: 30%;
   display: flex;
@@ -221,6 +235,7 @@ p {
 }
 
 .moon-text {
+  color: white;
   display: flex;
   align-items: left;
   flex-direction: column;
@@ -244,6 +259,10 @@ p {
 #mythology {
   overflow: hidden;
   height: 459px;
+  width: 95%;
+  margin-inline: auto;
+  border-radius: 8px;
+  border: 2px solid white;
 }
 .myth-img {
   max-width: 250px;
@@ -336,7 +355,8 @@ p {
 
 /*Footer styling*/
 footer {
-  background-color: black;
+  background-color: rgba(0, 0, 0, 0.8);
+  border-top: 2px solid white;
 }
 footer p {
   width: 100%;
