@@ -23,6 +23,10 @@ html {
   font-weight: normal;
 }
 
+:root{
+  --main-bg: rgba(0,0,0,0.75)
+}
+
 /* ========================= */
 /* HEADER                    */
 /* ========================= */
@@ -162,7 +166,7 @@ p {
 }
 .tl-card {
   border: 2px solid white;
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: var(--main-bg);
   padding: 10px;
   width: 25%;
   height: inherit;
@@ -196,7 +200,7 @@ p {
   display: flex;
   flex-direction: column;
   padding: 50px;
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: var(--main-bg);
   border-radius: 8px;
   border: 2px solid white;
 }
@@ -218,7 +222,7 @@ p {
 
 .moon-card {
   flex: 0 0 250px;
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: var(--main-bg);
   border-radius: 8px;
   border: 2px solid white;
   overflow: hidden;
@@ -355,7 +359,7 @@ p {
 
 /*Footer styling*/
 footer {
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: var(--main-bg);
   border-top: 2px solid white;
 }
 footer p {
