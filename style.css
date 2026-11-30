@@ -26,6 +26,7 @@ html {
 :root {
   --main-bg: rgba(0, 0, 0, 0.75);
   --accent-color: rgb(255, 255, 255);
+  --main-text-color: rgb(255, 255, 255);
 }
 
 /* ========================= */
@@ -83,7 +84,7 @@ header {
 
 .hero-text {
   max-width: 300px;
-  color: white;
+  color: var(--main-text-color);
   text-align: center;
   margin-top: 150px;
   margin-right: 150px;
@@ -127,7 +128,7 @@ p {
 #tl-line {
   width: 98%;
   height: 10px;
-  background-color: rgb(81, 174, 221);
+  background-color: rgb(186, 232, 255);
   display: flex;
   justify-content: space-between;
   position: relative;
@@ -178,7 +179,7 @@ p {
   overflow-y: scroll;
 }
 .tl-card * {
-  color: rgb(255, 255, 255);
+  color: var(--main-text-color);
   width: 100%;
   text-align: center;
 }
@@ -209,10 +210,10 @@ p {
 .moon-info h2 {
   text-align: center;
   margin-bottom: 20px;
-  color: white;
+  color: var(--main-text-color);
 }
 .moon-info p {
-  color: white;
+  color: var(--main-text-color);
 }
 
 .moon-slider {
@@ -242,7 +243,7 @@ p {
 }
 
 .moon-text {
-  color: white;
+  color: var(--main-text-color);
   display: flex;
   align-items: left;
   flex-direction: column;
@@ -309,7 +310,7 @@ p {
   padding-block: 15px;
 }
 #otherplanets h2 {
-  color: white;
+  color: var(--main-text-color);
   width: 100%;
   text-align: center;
   margin-bottom: 10px;
@@ -349,7 +350,7 @@ p {
   bottom: 20px;
   transition: 1s;
   font-weight: bolder;
-  color: white;
+  color: var(--main-text-color);
   font-family: "BrunoAce";
 }
 .planet:hover .planet-name {
@@ -368,5 +369,5 @@ footer {
 footer p {
   width: 100%;
   text-align: center;
-  color: white;
+  color: var(--main-text-color);
 }
