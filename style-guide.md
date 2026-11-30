@@ -2,11 +2,13 @@
 
 ## Colors
 
-### Primary
-
-### Neutral
+- background elements: rgba(0, 0, 0, 0.75)
+- background: images/space.jpg
+- text: rgb(255, 255, 255)
 
 ## Typography
+
+- font size: 16px
 
 ### Body
 
